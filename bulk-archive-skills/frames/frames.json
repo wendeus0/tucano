@@ -1,0 +1,147 @@
+{
+  "story": "bulk-archive-skills",
+  "head": "30f414bf2f5f464461ce1b87a193fa5402f139d7",
+  "dirty": false,
+  "at": "2026-12-22T00:37:16.403Z",
+  "node": "v24.22.2",
+  "fixture": "temporary SQLite, fake engines, en-US, owner",
+  "serverSha256": "7e50196f077336e13a19c5f66b3afbe37864deea103cea36afa34ba3ce7cd3bc",
+  "scriptSha256": "9bcbb8491c30d758d30a65e4159a3d87c5fbd949ddaf40debd30db94b8566a26",
+  "viewport": {
+    "width": 1180,
+    "height": 820
+  },
+  "rows": [
+    {
+      "frame": "01-selection.png",
+      "sha256": "8e78aca677372d55c5ceff5ea666fef849cdadc173f863f44a1e8d895fcdcf7a",
+      "visible": {
+        "x": 280,
+        "y": 255.375,
+        "width": 860,
+        "height": 44,
+        "visibility": "visible",
+        "opacity": 1,
+        "display": "flex"
+      },
+      "dialog": false,
+      "selected": [
+        "check-invoices",
+        "review-copy",
+        "summarize-meetings"
+      ],
+      "active": [
+        "check-invoices",
+        "draft-release-notes",
+        "review-copy",
+        "summarize-meetings"
+      ],
+      "archived": [],
+      "excludedRowUnchanged": true
+    },
+    {
+      "frame": "02-confirm.png",
+      "sha256": "3fe0431e185af752526cd6e99ec4b42bd17539cdeb2a89fe6dc4187f3228590e",
+      "visible": {
+        "x": 360,
+        "y": 330.78125,
+        "width": 460,
+        "height": 158.4375,
+        "visibility": "visible",
+        "opacity": 1,
+        "display": "flex"
+      },
+      "dialog": true,
+      "selected": [
+        "check-invoices",
+        "review-copy",
+        "summarize-meetings"
+      ],
+      "active": [
+        "check-invoices",
+        "draft-release-notes",
+        "review-copy",
+        "summarize-meetings"
+      ],
+      "archived": [],
+      "excludedRowUnchanged": true
+    },
+    {
+      "frame": "03-cancel.png",
+      "sha256": "cf8aca46a9a3d609e7c1432afbac560ab2660490385d52ad28e7f894bb9daa9d",
+      "visible": {
+        "x": 280,
+        "y": 255.375,
+        "width": 860,
+        "height": 44,
+        "visibility": "visible",
+        "opacity": 1,
+        "display": "flex"
+      },
+      "dialog": false,
+      "selected": [
+        "check-invoices",
+        "review-copy",
+        "summarize-meetings"
+      ],
+      "active": [
+        "check-invoices",
+        "draft-release-notes",
+        "review-copy",
+        "summarize-meetings"
+      ],
+      "archived": [],
+      "excludedRowUnchanged": true
+    },
+    {
+      "frame": "04-reload.png",
+      "sha256": "ddda1253a1c4cf41166d66e26ce9bc534ab3edfc240d4b35bb4bbdd19c551a1f",
+      "visible": {
+        "x": 280,
+        "y": 255.375,
+        "width": 860,
+        "height": 44,
+        "visibility": "visible",
+        "opacity": 1,
+        "display": "flex"
+      },
+      "dialog": false,
+      "selected": [],
+      "active": [
+        "draft-release-notes"
+      ],
+      "archived": [
+        "check-invoices",
+        "review-copy",
+        "summarize-meetings"
+      ],
+      "excludedRowUnchanged": true
+    },
+    {
+      "frame": "05-reactivate.png",
+      "sha256": "a6a498ce6eabb6db048785df0c9e9f3e848ae3bc927084c5fe92c154af650e68",
+      "visible": {
+        "x": 280,
+        "y": 255.375,
+        "width": 860,
+        "height": 44,
+        "visibility": "visible",
+        "opacity": 1,
+        "display": "flex"
+      },
+      "dialog": false,
+      "selected": [],
+      "active": [
+        "check-invoices",
+        "draft-release-notes"
+      ],
+      "archived": [
+        "review-copy",
+        "summarize-meetings"
+      ],
+      "excludedRowUnchanged": true
+    }
+  ],
+  "chrome": "159.0.8154.113",
+  "pageErrors": 0
+}
