@@ -1,12 +1,12 @@
 {
   "story": "tuca-channel-members",
-  "head": "2403e2725bceaaaa160f42b9569df3a5245d1d7c",
+  "head": "dbbf6eaf5a0b02c238ba94d73bfda174c00f5dac",
   "dirty": false,
-  "at": "2026-12-23T17:38:28.560Z",
-  "node": "v22.23.1",
+  "at": "2026-12-23T18:14:58.379Z",
+  "node": "v26.14.0",
   "fixture": "temporary data, fake engines, no seed, en-US, owner",
-  "serverSha256": "48f36a88e4fe1f1761eb6916e82dcaae4c04c9f8498cdae77def777a25cc978d",
-  "scriptSha256": "8a0ed2f0d9a62c208dc5cb9a9edcfd01d932aa0272cb15f36bb519cba590023e",
+  "serverSha256": "4487a8f24386fbd10d351f2d55b5b42ea0a6747cb79ae4d7b5a178c1a9bfc8fd",
+  "scriptSha256": "f86031ac68f2040add488686f59e20ae2bd39580b5a808f54ad09bf9a8324969",
   "viewport": {
     "width": 1180,
     "height": 820
@@ -14,7 +14,7 @@
   "rows": [
     {
       "frame": "01-proposed.png",
-      "sha256": "e0b7f6a15fe552d7d346429cd2a446966e8d8a5c4469b0962e4f1bcf6c584291",
+      "sha256": "e12a57e5d71708f881b2abe14f4e71fa7996d4cd45d739439cb0314b488e0003",
       "members": {
         "wellness": [
           "Nora"
@@ -39,7 +39,7 @@
     },
     {
       "frame": "02-applied.png",
-      "sha256": "f56e29a4f8ef52de9ce3d2d9c240907886cee4097971f9eabd54b1fbae50bdc6",
+      "sha256": "6361cf6d1be4e626ed35fba85903467c01aaa68ee069a2e8476f51c0b8f942ae",
       "members": {
         "wellness": [
           "Nora"
@@ -64,7 +64,7 @@
     },
     {
       "frame": "03-undone.png",
-      "sha256": "9a1c74cfac86faf68d01075b20be69c297df21226989a2b5e48224e7766a3b1f",
+      "sha256": "1021b28f5e31ecc5e2b5127141113adb21fd977ecb108ff519bf399335e363e2",
       "members": {
         "wellness": [
           "Nora"
@@ -84,6 +84,48 @@
         "#general Add: Nora",
         "#random Remove: Max",
         "undone"
+      ]
+    },
+    {
+      "frame": "04-leve-applied.png",
+      "sha256": "e953fde55887b8977c0d639acb6ad85942a806d67665bd0e9c6dcf2b7f06f9c3",
+      "members": {
+        "wellness": [
+          "Nora"
+        ],
+        "general": [
+          "Max",
+          "Nora"
+        ],
+        "random": [
+          "Otis"
+        ]
+      },
+      "card": [
+        "On the way, I set up:",
+        "I changed who is in the conversations. general: Add: Nora; random: Remove: Max.",
+        "Undo"
+      ]
+    },
+    {
+      "frame": "05-leve-undo-refused.png",
+      "sha256": "6c7153b5f9ad37010d2e3114c9ccce8b686d3b106cdbab60d9a8d2e3337b050f",
+      "members": {
+        "wellness": [
+          "Nora"
+        ],
+        "general": [
+          "Max"
+        ],
+        "random": [
+          "Otis"
+        ]
+      },
+      "card": [
+        "On the way, I set up:",
+        "I changed who is in the conversations. general: Add: Nora; random: Remove: Max.",
+        "Undo",
+        "Nora moved in or out of #general since. Change who is in it by hand."
       ]
     }
   ],

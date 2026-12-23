@@ -163,6 +163,25 @@ try {
   await page.getByText('undone', { exact: true }).first().waitFor()
   await saved('03-undone', before, page.locator('.draft-card').last())
 
+  // Leve, applying right away: the receipt, then an Undo refused because Nora was taken out by hand.
+  await rpc('updateSettings', { patch: { viewMode: 'leve', tucaApplyNow: null } })
+  await delay(2000)
+  // Leve lists the talk with the Tuca under "Requests": open it before going on.
+  await page.getByText(/^Call propose/).last().click()
+  await say([{ channel: 'general', add: ['nora'] }, { channel: 'random', remove: ['max'] }])
+  const receipt = page.locator('.lva').last()
+  await receipt.getByRole('button', { name: 'Undo', exact: true }).waitFor()
+  await delay(1500)
+  await saved('04-leve-applied', after, receipt)
+  await rpc('setChannelMembers', { id: ids['#general'], agentIds: [ids['Max']] })
+  const byHand = { wellness: ['Nora'], general: ['Max'], random: ['Otis'] }
+  assert.deepEqual(await membersOf(), byHand)
+  await receipt.getByRole('button', { name: 'Undo', exact: true }).click()
+  const refused = receipt.locator('.lva__error')
+  await refused.waitFor()
+  assert.match(await refused.innerText(), /#general/)
+  await saved('05-leve-undo-refused', byHand, receipt)
+
   assert.deepEqual(errors, [])
   clean()
   assert.equal(git('rev-parse', 'HEAD'), head)
