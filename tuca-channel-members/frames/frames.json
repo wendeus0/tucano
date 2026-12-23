@@ -1,0 +1,92 @@
+{
+  "story": "tuca-channel-members",
+  "head": "2403e2725bceaaaa160f42b9569df3a5245d1d7c",
+  "dirty": false,
+  "at": "2026-12-23T17:38:28.560Z",
+  "node": "v22.23.1",
+  "fixture": "temporary data, fake engines, no seed, en-US, owner",
+  "serverSha256": "48f36a88e4fe1f1761eb6916e82dcaae4c04c9f8498cdae77def777a25cc978d",
+  "scriptSha256": "8a0ed2f0d9a62c208dc5cb9a9edcfd01d932aa0272cb15f36bb519cba590023e",
+  "viewport": {
+    "width": 1180,
+    "height": 820
+  },
+  "rows": [
+    {
+      "frame": "01-proposed.png",
+      "sha256": "e0b7f6a15fe552d7d346429cd2a446966e8d8a5c4469b0962e4f1bcf6c584291",
+      "members": {
+        "wellness": [
+          "Nora"
+        ],
+        "general": [
+          "Max"
+        ],
+        "random": [
+          "Max",
+          "Otis"
+        ]
+      },
+      "card": [
+        "Change who is in channels",
+        "2 channels",
+        "proposed by Tuca",
+        "#general Add: Nora",
+        "#random Remove: Max",
+        "Apply",
+        "Discard"
+      ]
+    },
+    {
+      "frame": "02-applied.png",
+      "sha256": "f56e29a4f8ef52de9ce3d2d9c240907886cee4097971f9eabd54b1fbae50bdc6",
+      "members": {
+        "wellness": [
+          "Nora"
+        ],
+        "general": [
+          "Max",
+          "Nora"
+        ],
+        "random": [
+          "Otis"
+        ]
+      },
+      "card": [
+        "Change who is in channels",
+        "2 channels",
+        "proposed by Tuca",
+        "#general Add: Nora",
+        "#random Remove: Max",
+        "applied",
+        "Undo"
+      ]
+    },
+    {
+      "frame": "03-undone.png",
+      "sha256": "9a1c74cfac86faf68d01075b20be69c297df21226989a2b5e48224e7766a3b1f",
+      "members": {
+        "wellness": [
+          "Nora"
+        ],
+        "general": [
+          "Max"
+        ],
+        "random": [
+          "Max",
+          "Otis"
+        ]
+      },
+      "card": [
+        "Change who is in channels",
+        "2 channels",
+        "proposed by Tuca",
+        "#general Add: Nora",
+        "#random Remove: Max",
+        "undone"
+      ]
+    }
+  ],
+  "chrome": "159.0.8154.113",
+  "pageErrors": 0
+}
