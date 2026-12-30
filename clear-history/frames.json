@@ -1,0 +1,251 @@
+{
+  "head": "d85b27ba416bbe32c29091298dfdade77d530f03",
+  "story": "clear-history",
+  "driver": "scripts/ui.mjs",
+  "at": "2026-12-30T01:01:31.814Z",
+  "environment": {
+    "image": "mcr.microsoft.com/playwright@sha256:a0f4498920a5dbac63196d9140ed738ef00470f27e2e74029abd8850b7bd5717",
+    "os": "Ubuntu 24.04.4 LTS",
+    "arch": "arm64",
+    "node": "v24.20.0",
+    "chromium": "153.0.8010.12",
+    "playwright": "1.64.1",
+    "locale": "en-US",
+    "theme": "default",
+    "engines": "fake",
+    "telemetry": "off",
+    "network": "loopback only",
+    "size": [
+      1440,
+      900
+    ]
+  },
+  "notes": [
+    "Default fake replies are hard-coded in Portuguese even in an English UI.",
+    "The summary is a temporary fixture. Session count was checked without simulating a live session."
+  ],
+  "checks": {
+    "cancel": {
+      "status": "passed",
+      "detail": "Same four messages, receipts, summary, marker and DM after Cancel."
+    },
+    "reload": {
+      "status": "passed",
+      "detail": "Same active sidebar DM identifier and zero old messages after reload and reopen."
+    },
+    "storage": {
+      "status": "passed",
+      "detail": {
+        "messages": 4,
+        "receipts": 2,
+        "seededSummaryCleared": true,
+        "summaryCursorAtCut": true,
+        "storedSessionsBefore": 0,
+        "storedSessionsAfter": 0
+      }
+    },
+    "liveSessionEviction": {
+      "status": "not checked",
+      "detail": "The default fake engine does not keep sessions."
+    },
+    "context": {
+      "status": "passed",
+      "detail": "Observed the new request at fake engine entry without either earlier request or the seeded summary."
+    },
+    "command": {
+      "status": "passed",
+      "detail": "Clear RPC only, no send RPC, no stored /new message or new fake turn."
+    },
+    "isolation": {
+      "status": "passed",
+      "detail": "The other DM retained its identifier, messages, receipts and summary state across each clear."
+    },
+    "entryPoints": {
+      "status": "passed",
+      "detail": "Measured visible, unobstructed controls in both modes, including the Tuca header."
+    },
+    "channelPermissions": {
+      "status": "passed",
+      "detail": "Same open channel, owner sees Clear history. Separate member browser context has neither menu item nor command suggestion."
+    },
+    "thread": {
+      "status": "not checked",
+      "detail": "The thread closed on the live update from the other tab before submission. No artificial network delay."
+    },
+    "console": {
+      "status": "passed",
+      "detail": "No console or page errors on the owner, other tab or member page."
+    }
+  },
+  "errors": [],
+  "rows": [
+    {
+      "frame": "frames/01-before.png",
+      "note": "Lia DM with two exchanges and the history action.",
+      "measured": {
+        "x": 136,
+        "y": 684.5625,
+        "width": 218,
+        "height": 34.140625,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/02-confirm.png",
+      "note": "The confirmation explains what stops and what is retained.",
+      "measured": {
+        "x": 810.671875,
+        "y": 526.265625,
+        "width": 112.328125,
+        "height": 38,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/03-cleared.png",
+      "note": "Same DM in the sidebar, with a dated divider and no old messages.",
+      "measured": {
+        "x": 276,
+        "y": 96,
+        "width": 1138,
+        "height": 18.59375,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/04-next-message.png",
+      "note": "First new request and fake reply below the divider.",
+      "measured": {
+        "x": 276,
+        "y": 96,
+        "width": 1138,
+        "height": 18.59375,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/05-new-command.png",
+      "note": "The command is offered in a second DM with existing messages.",
+      "measured": {
+        "x": 453,
+        "y": 753.9375,
+        "width": 330,
+        "height": 33.6875,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/06-new-cleared.png",
+      "note": "Theo DM after confirming /new.",
+      "measured": {
+        "x": 276,
+        "y": 96,
+        "width": 1138,
+        "height": 18.59375,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/08-channel-menu.png",
+      "note": "The owner can clear an open channel.",
+      "measured": {
+        "x": 136,
+        "y": 559.84375,
+        "width": 218,
+        "height": 34.140625,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/09-channel-settings.png",
+      "note": "Channel settings in Complete mode.",
+      "measured": {
+        "x": 517,
+        "y": 659.5,
+        "width": 112.328125,
+        "height": 38,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/10-tuca.png",
+      "note": "Tuca offers Clear history separately from New conversation.",
+      "measured": {
+        "x": 640.5,
+        "y": 89.875,
+        "width": 90.140625,
+        "height": 28,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/11-simple-dm.png",
+      "note": "Simple mode, Lia DM after the first new reply.",
+      "measured": {
+        "x": 1287,
+        "y": 33,
+        "width": 109,
+        "height": 34,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/12-simple-group.png",
+      "note": "Simple mode, group sidebar.",
+      "measured": {
+        "x": 1108,
+        "y": 449.734375,
+        "width": 268,
+        "height": 36,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    },
+    {
+      "frame": "frames/13-simple-settings.png",
+      "note": "Simple mode, group settings.",
+      "measured": {
+        "x": 593,
+        "y": 624.9375,
+        "width": 504,
+        "height": 36,
+        "display": "flex",
+        "visibility": "visible",
+        "opacity": "1",
+        "uncovered": true
+      }
+    }
+  ]
+}
